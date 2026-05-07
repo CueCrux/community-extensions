@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ext.quote",
+    "name": "Quote of the Day",
+    "version": "0.1.0",
+    "summary": "Phase A external-tool extension. Returns a programming quote-of-the-day.",
+    "manifest_url": "https://raw.githubusercontent.com/CueCrux/community-extensions/main/extensions/ext-quote/manifest.json",
+    "manifest_local_path": "extensions/ext-quote/manifest.json",
+    "repo_url": "https://github.com/CueCrux/example-extension-quote-of-the-day",
+    "kind": "external_tool",
+    "trust_tier": "community_reviewed"
+  },
+  {
+    "id": "ext.summarise",
+    "name": "Wasm summariser",
+    "version": "0.1.0",
+    "summary": "Phase B WASM extension. Reads facts under a prefix, returns + persists an extractive summary.",
+    "manifest_url": "https://raw.githubusercontent.com/CueCrux/community-extensions/main/extensions/ext-summarise/manifest.json",
+    "manifest_local_path": "extensions/ext-summarise/manifest.json",
+    "repo_url": "https://github.com/CueCrux/example-extension-wasm-summarise",
+    "kind": "wasm",
+    "trust_tier": "community_reviewed"
+  }
+]

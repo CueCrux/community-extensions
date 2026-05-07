@@ -1,0 +1,6 @@
+{
+  "_comment": "PUBLIC CURATOR KEY for the example community-extensions registry. Deterministically derived from the literal label 'cuecrux-community-extensions-curator-key-v1'. SAFE to commit; UNSAFE for production. A real registry uses an offline-stored curator key.",
+  "schema": "cuecrux.community-extensions.curator-keypair.v1",
+  "signing_key_seed_hex": "872e5f5d50fa1fa2f4f613f9227c201ddb2f00013d620e142113e87144593e48",
+  "passport_fpr_label": "p_curator_dev_v1"
+}

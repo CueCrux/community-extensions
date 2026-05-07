@@ -1,0 +1,35 @@
+{
+  "schema": "crux.community-extensions.index.v1",
+  "updated_at_unix_ms": 1778114758170,
+  "curator_passport_fpr": "p_4f5f8284d2af1610c1c382b2ab24c92a",
+  "entries": [
+    {
+      "id": "ext.quote",
+      "name": "Quote of the Day",
+      "version": "0.1.0",
+      "summary": "Phase A external-tool extension. Returns a programming quote-of-the-day.",
+      "manifest_url": "https://raw.githubusercontent.com/CueCrux/community-extensions/main/extensions/ext-quote/manifest.json",
+      "manifest_sha256": "2559af64135c43eca54aec7c7c1b5aab8cca0e7a1d4e2292589d2f4f0a204dca",
+      "repo_url": "https://github.com/CueCrux/example-extension-quote-of-the-day",
+      "kind": "external_tool",
+      "trust_tier": "community_reviewed"
+    },
+    {
+      "id": "ext.summarise",
+      "name": "Wasm summariser",
+      "version": "0.1.0",
+      "summary": "Phase B WASM extension. Reads facts under a prefix, returns + persists an extractive summary.",
+      "manifest_url": "https://raw.githubusercontent.com/CueCrux/community-extensions/main/extensions/ext-summarise/manifest.json",
+      "manifest_sha256": "4a4fcac4d36060659cb896b5bbe2605c3b8f768237eb07d1ac42ce7e56f8003f",
+      "repo_url": "https://github.com/CueCrux/example-extension-wasm-summarise",
+      "kind": "wasm",
+      "trust_tier": "community_reviewed"
+    }
+  ],
+  "signature": {
+    "alg": "ed25519",
+    "passport_fpr": "p_4f5f8284d2af1610c1c382b2ab24c92a",
+    "public_key_hex": "5a8fc6172cbc3660128cc8d83db579ab82185bfb61dd06eeb492d1e46afb1637",
+    "sig": "bPfdP/T8WDFIspyjIjBepH7WF7E6Wz8cdCW81P4T0o8vsOmN+7uiiSKf2eERxCOn+7B2FYyoBrAbqZOWw3sWCg=="
+  }
+}
